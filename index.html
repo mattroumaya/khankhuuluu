@@ -3,22 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Facts about the Khankhuuluu</title>
+  <title>~*~ KHANKHUULUU FACTS ~*~</title>
   <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 16px; }
-    .video { position: relative; padding-bottom: 56.25%; height: 0; margin: 24px 0; }
+    body {
+      background-color: #000;
+      background-image:
+        radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+        radial-gradient(1px 1px at 80px 120px, #ff6600, transparent),
+        radial-gradient(1px 1px at 150px 60px, #fff, transparent),
+        radial-gradient(2px 2px at 200px 170px, #ff0000, transparent),
+        radial-gradient(1px 1px at 260px 90px, #ffcc00, transparent);
+      background-size: 300px 200px;
+      color: #ffcc66;
+      font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive;
+      max-width: 860px; margin: 0 auto; padding: 16px; line-height: 1.5;
+    }
+    a { color: #ff6600; font-weight: bold; }
+    a:visited { color: #cc0000; }
+    a:hover { color: #000; background: #ffcc00; }
+
+    .construction {
+      background: repeating-linear-gradient(45deg, #ffcc00 0 20px, #000 20px 40px);
+      padding: 6px; margin-bottom: 12px; text-align: center;
+    }
+    .construction span {
+      background: #000; color: #ffcc00; padding: 4px 12px;
+      font-family: "Courier New", monospace; font-weight: bold;
+    }
+
+    marquee {
+      background: #cc0000; color: #ffcc00; font-family: "Courier New", monospace;
+      font-weight: bold; padding: 6px; border: 3px ridge #ff6600; margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: Impact, "Arial Black", sans-serif; font-size: 3.2em; text-align: center;
+      letter-spacing: 4px; margin: 10px 0;
+      background: linear-gradient(to bottom, #ffff00, #ff6600 50%, #cc0000);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      text-shadow: 0 0 12px rgba(255, 80, 0, 0.6);
+      filter: drop-shadow(3px 3px 0 #330000);
+    }
+    h2 {
+      font-family: Impact, "Arial Black", sans-serif; color: #ff3300; letter-spacing: 2px;
+      border-bottom: 3px double #ff6600; padding-bottom: 4px; text-shadow: 2px 2px 0 #000, 0 0 8px #ff0000;
+    }
+
+    .blink { animation: blink 1s steps(2, start) infinite; color: #ff0000; font-weight: bold; }
+    @keyframes blink { to { visibility: hidden; } }
+
+    .rainbow { animation: fire 1.5s linear infinite; font-weight: bold; }
+    @keyframes fire { 0% { color: #ff0000; } 33% { color: #ff6600; } 66% { color: #ffcc00; } 100% { color: #ff0000; } }
+
+    .box {
+      background: rgba(20, 0, 0, 0.85); border: 4px ridge #ff3300;
+      padding: 14px 18px; margin: 18px 0; box-shadow: 0 0 18px #ff3300;
+    }
+    hr { border: 0; height: 6px; background: linear-gradient(to right, #000, #ff0000, #ff6600, #ffcc00, #ff6600, #ff0000, #000); margin: 24px 0; }
+
+    pre.ascii {
+      font-family: "Courier New", monospace; color: #33ff33; background: #000;
+      border: 2px inset #ff6600; padding: 10px; overflow-x: auto; font-size: 0.85em; line-height: 1.15; margin: 0;
+    }
+    .ascii-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin: 16px 0; }
+    .ascii-row pre { flex: 1 1 240px; }
+
+    .video { position: relative; padding-bottom: 56.25%; height: 0; border: 6px outset #ff6600; }
     .video iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-    figure { margin: 0; background: #f4f4f4; padding: 10px; border-radius: 8px; }
-    figure img { width: 100%; height: auto; display: block; background: #fff; }
-    figcaption { font-size: 0.8em; color: #444; margin-top: 8px; }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    figure { margin: 0; background: #1a0000; padding: 8px; border: 4px ridge #ff6600; }
+    figure img { width: 100%; height: auto; display: block; background: #fff; border: 2px solid #000; }
+    figcaption { font-size: 0.75em; color: #ffcc66; margin-top: 6px; font-family: Verdana, sans-serif; }
+    figcaption a { color: #ff9933; }
+
+    ol.facts { padding-left: 28px; }
+    ol.facts li { margin-bottom: 10px; }
+    ol.facts li::marker { color: #ff3300; font-family: Impact, sans-serif; font-size: 1.2em; }
+    ol.facts strong { color: #ff6600; }
+
+    .counter {
+      display: inline-block; font-family: "Courier New", monospace; font-size: 1.4em; letter-spacing: 3px;
+      background: #000; color: #ff0000; border: 3px inset #666; padding: 2px 8px; text-shadow: 0 0 6px #ff0000;
+    }
+    .badges { text-align: center; margin: 12px 0; }
+    .badge {
+      display: inline-block; margin: 4px; padding: 3px 8px; font-family: Verdana, sans-serif; font-size: 0.7em; font-weight: bold;
+      border: 2px outset #ccc; background: linear-gradient(#ff6600, #990000); color: #fff;
+    }
+    .webring { text-align: center; font-family: "Courier New", monospace; }
+    .sources { font-size: 0.75em; color: #cc9966; font-family: Verdana, sans-serif; }
+    .center { text-align: center; }
   </style>
 </head>
 <body>
-  <h1>Khankhuuluu Facts</h1>
-  <p>Khankhuuluu is an extinct genus of early tyrannosauroid theropod dinosaurs from the Late Cretaceous of what is now the Gobi Desert in Mongolia.</p>
-  <p>There is a Philadelphia-based death metal band dedicated to the Khankhuuluu.</p>
 
+  <div class="construction"><span>🚧 UNDER CONSTRUCTION 🚧 PARDON OUR DUST 🚧</span></div>
+
+  <marquee scrollamount="6">*** WELCOME TO THE ULTIMATE KHANKHUULUU FAN PAGE *** THE DRAGON PRINCE OF MONGOLIA LIVES ON *** SIGN MY GUESTBOOK *** RAWR ***</marquee>
+
+  <h1>KHANKHUULUU FACTS</h1>
+  <p class="center"><span class="blink">NEW!</span> <span class="rainbow">Updated December 2026!!!</span> <span class="blink">NEW!</span></p>
+
+  <div class="ascii-row">
+<pre class="ascii">
+                 __
+                / _)   RAWR!!
+       _.----._/ /
+      /         /
+   __/ (  | (  |
+  /__.-'|_|--|_|
+</pre>
+<pre class="ascii">
+              .-=-.
+         ____/ o  |_
+        (__________ \
+          \/\/\/\/ \ \______
+            /\/\/\  \       '--.__
+                    |  |  KHAN     '-.
+                    |  |___KHUU____.-'
+                   /_/      \_\  LUU
+</pre>
+  </div>
+
+  <div class="box">
+    <p>Khankhuuluu is an extinct genus of early tyrannosauroid theropod dinosaurs from the Late Cretaceous of what is now the Gobi Desert in Mongolia.</p>
+    <p>There is a Philadelphia-based death metal band dedicated to the Khankhuuluu. 🤘🔥🤘</p>
+  </div>
+
+  <hr>
+  <h2>🔥 WATCH THIS!!! 🔥</h2>
   <div class="video">
     <iframe src="https://www.youtube.com/embed/5LUp_CMkApc"
       title="YouTube video" frameborder="0"
@@ -26,7 +140,8 @@
       allowfullscreen></iframe>
   </div>
 
-  <h2>Gallery</h2>
+  <hr>
+  <h2>📸 PICTURE GALLERY 📸</h2>
   <div class="gallery">
     <figure>
       <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Khankhuuluu_mongoliensis.png" alt="Life reconstruction of Khankhuuluu mongoliensis">
@@ -48,6 +163,61 @@
       <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Khankhuuluu_Size_Comparison.svg" alt="Size comparison of Khankhuuluu with an adult human">
       <figcaption>Size compared with a 1.8 m adult human. By SlvrHwk, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Khankhuuluu_Size_Comparison.svg">Wikimedia Commons</a></figcaption>
     </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bayan_Shireh_Formation_Fauna.png" alt="Chart of dinosaurs from the Bayan Shireh Formation, including Khankhuuluu">
+      <figcaption>Dinosaurs of the Bayan Shireh Formation, including Khankhuuluu. By PaleoNeolitic, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Bayan_Shireh_Formation_Fauna.png">Wikimedia Commons</a></figcaption>
+    </figure>
   </div>
+
+  <hr>
+  <h2>🦖 15 LESSER-KNOWN FACTS 🦖</h2>
+  <div class="box">
+    <ol class="facts">
+      <li><strong>Its name means "Dragon Prince of Mongolia."</strong> It combines the Mongolian words <em>khankhuu</em> ("prince") and <em>luu</em> ("dragon"). It's pronounced roughly "khahn-KOO-loo."</li>
+      <li><strong>"Prince" was chosen on purpose.</strong> Khankhuuluu came before the giant "tyrant lizard" kings like <em>Tyrannosaurus</em>, so it's the prince of the lineage.</li>
+      <li><strong>It was hiding in plain sight for about 50 years.</strong> Its bones were dug up in 1972 and 1973, but it wasn't named as a new species until 2025.</li>
+      <li><strong>It was first mistaken for a different dinosaur.</strong> In 1977, the Mongolian paleontologist Altangerel Perle assigned the bones to <em>Alectrosaurus</em>, a tyrannosauroid from China.</li>
+      <li><strong>Some of its bones are missing.</strong> Several skull and jaw bones and a hand claw that Perle described in 1977 couldn't be found when scientists restudied the fossils for the 2025 paper.</li>
+      <li><strong>It was about the size of a horse.</strong> It weighed an estimated 750 kg (about 1,650 lb), two to three times smaller than its giant descendants.</li>
+      <li><strong>It was tall and lanky.</strong> It stood about 2 m (6.6 ft) tall at the hips, was at least twice that long, and had long, slender legs built for speed.</li>
+      <li><strong>Its skull was 60 to 70 cm long</strong> (about 2 feet), even though no complete skull has ever been found.</li>
+      <li><strong>It had tiny starter horns.</strong> Small bony bumps on its skull later grew into the bigger horns of <em>Albertosaurus</em> and <em>Gorgosaurus</em>, which may have been used for display or intimidation.</li>
+      <li><strong>The known fossils were grown-ups.</strong> Fused vertebrae and developed skull ornaments show both main specimens were mature adults, not juveniles.</li>
+      <li><strong>Its adult skull looked like a teenage T. rex's.</strong> It had a shallow snout and round eye sockets, much like juvenile tyrannosaurs.</li>
+      <li><strong>It had more teeth than T. rex.</strong> Its upper jaw held about 17 teeth and its lower jaw 18 or 19. They were narrower and more blade-like than the bone-crushing teeth of later tyrannosaurs.</li>
+      <li><strong>It may be the closest-known ancestor of T. rex.</strong> The 2025 study places it just outside the "true tyrannosaurs" (Eutyrannosauria), the group that includes <em>T. rex</em>.</li>
+      <li><strong>Its relatives crossed continents.</strong> The researchers think Khankhuuluu or a close relative migrated from Asia to North America around 85 million years ago. There, its descendants evolved into giants, and later one lineage returned to Asia.</li>
+      <li><strong>It shared its world with some very strange neighbors.</strong> Its home had rivers and big lakes in a semi-arid climate, along with the giant-clawed therizinosaur <em>Segnosaurus</em>, the large raptor <em>Achillobator</em>, armored ankylosaurs, and pterosaurs.</li>
+    </ol>
+  </div>
+
+  <div class="ascii-row">
+<pre class="ascii">
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   THANK YOU FOR VISITING MY HOMEPAGE!!!
+         __                __
+        / _)              (_ \
+   .-^^/ /                  \ \^^-.
+  (___/ /    ~ RAWR ~ RAWR ~ \ \___)
+     /_/                      \_\
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+</pre>
+  </div>
+
+  <hr>
+  <div class="center">
+    <p>You are visitor number: <span class="counter">0066642</span></p>
+    <p class="webring">[ <a href="#">&lt;&lt; Prev</a> | <a href="#">Random</a> | 🦖 <b>The Dino Metal Webring</b> 🦖 | <a href="#">Next &gt;&gt;</a> ]</p>
+    <div class="badges">
+      <span class="badge">BEST VIEWED IN NETSCAPE 4.0</span>
+      <span class="badge">800 x 600</span>
+      <span class="badge">MADE WITH NOTEPAD</span>
+      <span class="badge">🔥 HTML 3.2 🔥</span>
+    </div>
+    <p><span class="blink">✉</span> <a href="#">Sign my Guestbook!</a> <span class="blink">✉</span></p>
+  </div>
+
+  <p class="sources">Sources: <a href="https://en.wikipedia.org/wiki/Khankhuuluu">Wikipedia: Khankhuuluu</a>; Voris et al. (2025), "A new Mongolian tyrannosauroid and the evolution of Eutyrannosauria," <a href="https://doi.org/10.1038/s41586-025-08964-6"><em>Nature</em></a>; <a href="https://www.sci.news/paleontology/khankhuuluu-mongoliensis-13982.html">Sci.News</a>.</p>
+
 </body>
 </html>
